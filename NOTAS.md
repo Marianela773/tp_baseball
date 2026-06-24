@@ -3,7 +3,7 @@
 # Criterio para crear la variable respuesta swing en base a la variable description
 
 
-Se definen las categorías de la variable description y al final de cada una se escribe (0), (1) o (Indefinido) indicando "No hubo swing", "Sí hubo swing", "Puede haber hecho o no swing" respectivamente.
+Se definen las categorías de la variable `description`, según las referencias, y al final de cada una se escribe (0), (1) o (Indefinido) indicando "No hubo *swing*", "Sí hubo *swing*", "Puede haber hecho o no *swing*" respectivamente.
 
 **ball**: Una bola es un lanzamiento que no entra en la zona de strike en el aire y no es golpeado por el bateador. Si el lanzamiento toca el suelo y rebota a través de la zona de strike, es una "bola". (0)
 
@@ -54,7 +54,6 @@ Luego se investigó un poco más sobre las categorías indefinidas.
 # Referencias
 
 - https://www.mlb.com/glossary
-- https://www.mlb.com/glossary/rules, https://mktg.mlbstatic.com/mlb/
-- official-information/2025-official-baseball-rules.pdf
+- https://mktg.mlbstatic.com/mlb/official-information/2025-official-baseball-rules.pdf
 - https://www.baseball-almanac.com
 

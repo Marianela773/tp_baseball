@@ -46,7 +46,9 @@ def crear_swing(df: pl.DataFrame) -> pl.DataFrame:
 
 
 
-def transformar(df: pl.DataFrame) -> pl.DataFrame:
+# Fc para hacer que plate_z sea 0 cuando tiene valores negativos
+
+def corregir_plate_z(df: pl.DataFrame) -> pl.DataFrame:
 
     # ------------------------------------------------------------------- #
     # plate_z
@@ -57,12 +59,20 @@ def transformar(df: pl.DataFrame) -> pl.DataFrame:
     # por lo tanto se convierten estos valores a 0
 
     # Convertimos los plate_z negativos a cero.
-    df = df.with_columns(
+    return df.with_columns(
         pl.when(pl.col("plate_z") < 0)
           .then(0)
           .otherwise(pl.col("plate_z"))
           .alias("plate_z")
     )
+
+
+
+# Fc para crear una variable que dice si la pelota cayo dentro de la zona de 
+# strike (a partir de las 4 vars que indican donde cayo la pelota y luego se 
+# eliminan esas variables)
+
+def crear_is_strike_zone(df: pl.DataFrame) -> pl.DataFrame:
 
     # ------------------------------------------------------------------- #
     # Creamos la variable is_strike_zone

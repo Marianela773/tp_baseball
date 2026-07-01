@@ -3,3 +3,6 @@
 
 # Ambiente virtual
 .venv/
+
+# Ruff stuff:
+.ruff_cache/

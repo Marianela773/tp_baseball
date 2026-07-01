@@ -2,7 +2,7 @@
 
 ## Objetivo
 
-Este proyecto tiene como objetivo construir un modelo que permita estimar la probabilidad de que un bateador haga *swing* ante un determinado *pitcheo*.
+Este proyecto tiene como objetivo construir un modelo que permita estimar la probabilidad de que un bateador haga *swing* ante un determinado pitcheo.
 
 Se cuenta con datos de una primera temporada que son utilizados para:
 
